@@ -1,4 +1,4 @@
-# Vangbots (August 2023 Rewrite)
+# Vangbot
 
 > [!NOTE]
 > **Context**: This project was built during my high school years (2023). While it might not be the most sophisticated codebase compared to my current work, it serves as a testament to my early coding journey and proof of my ability to build complex logic and integrations from scratch, entirely without AI assistance. The only part that has been edited since August of 2023 is removal of API keys (since little liam didn't know what an ENV file was let alone pushing to github)
